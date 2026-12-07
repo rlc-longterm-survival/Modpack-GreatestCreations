@@ -70,7 +70,7 @@ hash = "f347d1f1bbeb79834a196c514a17435968d5fc7a13a8065acb905ef9194728ea"
 
 [[files]]
 file = "config/customwindowtitle-client.toml"
-hash = "c1e35de6d6815bfc42097277e48f8215e1c13d1470398f21893702855b922f7f"
+hash = "5969ab3cde49e3179710f8db280fe5b36ab2ab49f64c8d310f0b7b65f2618b76"
 
 [[files]]
 file = "config/dew_drop_daily_weather-server.toml"
@@ -87,6 +87,10 @@ hash = "392830df9de14d708e92b8de09d4ffb6e928f287862e6b4ad97cad2982a05e37"
 [[files]]
 file = "config/fml.toml"
 hash = "ed23f307a1111179b9be35031e64f8d76a9a5fb71bb891e5e9b3f62d6e2702da"
+
+[[files]]
+file = "config/hexcasting-server.toml"
+hash = "305ce743b2ef9fba39cd8d6cb536113f4b5d1eb870c0ecc7bc031a332b14012f"
 
 [[files]]
 file = "config/immersiveminimaps.toml"

@@ -1,0 +1,5 @@
+[Spells]
+	#The maximum number of actions that can be executed in one tick, to avoid hanging the server.
+	#Range: > 0
+	#The default value at 1.20.1 initial release is 10^6, so we still use this setting here.
+	maxOpCount = 1000000

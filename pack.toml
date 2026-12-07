@@ -1,12 +1,12 @@
 name = "GreatestCreations-Twenty"
 author = "i@ak-ioi.com"
-version = "3.4.1"
+version = "3.4.2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "95f53a879498192804bd695084514558d714f543df190b3cc79e9a42748d183b"
+hash = "79587cd4deabd13eb98ad39f9a1db805984f6bbaa53e37553c5ba07c523af762"
 
 [versions]
 forge = "47.4.20"
